@@ -1,0 +1,5 @@
+{
+  "name": "A Suitcase Full of Sounds - Storybook Creator",
+  "description": "An AI-powered children's storybook generator that creates a multi-page illustrated book titled 'A Suitcase Full of Sounds' using Gemini for text and image generation, following professional publishing structures.",
+  "requestFramePermissions": []
+}
